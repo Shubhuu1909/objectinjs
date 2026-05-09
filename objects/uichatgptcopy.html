@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Counter App</title>
+
+<style>
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #f4f6f8;
+    font-family: Arial, sans-serif;
+  }
+
+  .card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 250px;
+  }
+
+  #cont {
+    font-size: 50px;
+    margin: 20px 0;
+    display: block;
+    font-weight: bold;
+  }
+
+  button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.2s;
+  }
+
+  .plus {
+    background: #4CAF50;
+    color: white;
+  }
+
+  .minus {
+    background: #f44336;
+    color: white;
+  }
+
+  .reset {
+    background: #2196F3;
+    color: white;
+  }
+
+  button:hover {
+    transform: scale(1.1);
+  }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <h2>Counter App</h2>
+
+  <span id="cont">0</span>
+
+  <button class="minus" onclick="decr()">-</button>
+  <button class="reset" onclick="reset()">Reset</button>
+  <button class="plus" onclick="incr()">+</button>
+</div>
+
+<script>
+let count = 0;
+let res = document.getElementById("cont");
+
+function update() {
+  res.textContent = count;
+}
+
+function incr() {
+  if (count < 10) count++;
+  update();
+}
+
+function decr() {
+  if (count > 0) count--;
+  update();
+}
+
+function reset() {
+  count = 0;
+  update();
+}
+</script>
+
+</body>
+</html>

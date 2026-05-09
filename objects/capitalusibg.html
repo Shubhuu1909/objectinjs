@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1   id="cap">hello im learing a js and html</h1>
+    <button onclick="capital()">CAPITAL</button>
+    <button onclick="small()">SMALL</button>
+
+
+    <script>
+        let cap1=document.getElementById("cap")
+        let res;
+        
+
+        function capital (){
+           let cap3 = cap1.textContent.toLocaleUpperCase()
+           cap1.textContent= cap3
+        }
+
+        function small (){
+           let cap3 = cap1.textContent.toLocaleLowerCase()
+           cap1.textContent= cap3
+        }
+    </script>
+</body>
+</html>
